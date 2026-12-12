@@ -22,6 +22,12 @@ const otherProjects = [
     img: 'harbor.png',
     desc: 'Fish catch log with photo, species, location, weight and condition. Import and export in CSV and JSON.',
   },
+  {
+    name: 'multi-tenant app',
+    href: 'https://github.com/aness793/multi_tenant_app',
+    img: 'multi-tenant.png',
+    desc: 'multi-tenant app with user authentication and role-based access control',
+  },
 ]
 
 export default function Projects() {
